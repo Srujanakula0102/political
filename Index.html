@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Narendra Modi Inspired Political Site</title>
+<link rel="stylesheet" href="ppp.css">
+<!-- <style>
+  /* Reset */
+  * {
+    box-sizing: border-box;
+    margin: 0; padding: 0;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff;
+    color: #333;
+    line-height: 1.6;
+  }
+  a {
+    text-decoration: none;
+    color: #e46e24; /* saffron */
+  }
+  a:hover {
+    color: #b35317;
+  }
+
+  /* Container */
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header {
+    background: #FF7F00; /* bright saffron */
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header h1 {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.8rem;
+    font-family: 'Georgia', serif;
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  nav a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 8px 15px;
+    border-radius: 4px;
+    color: white;
+    transition: background 0.3s ease;
+  }
+  nav a:hover, nav a.active {
+    background: white;
+    color: #FF7F00;
+  }
+
+  /* Language selector */
+  #lang-select {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 600;
+    background: white;
+    color: #FF7F00;
+    cursor: pointer;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    height: 450px;
+    background: url('https://wallpaperaccess.com/full/1917963.jpg') center center/cover no-repeat;
+   
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px #000;
+  }
+  .hero .hero-content {
+    max-width: 600px;
+    margin-left: 40px;
+  }
+  .hero h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  .hero p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+  .btn-primary {
+    background-color: #FF7F00;
+    padding: 12px 30px;
+    font-weight: 600;
+    border: none;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(182, 136, 91, 0.6);
+    transition: background-color 0.3s ease;
+  }
+  .btn-primary:hover {
+    background-color: #cc6600;
+  }
+
+  /* Sections */
+  section {
+    padding: 60px 0;
+    border-bottom: 1px solid #eee;
+  }
+  ul>li{
+    color: white;
+  }
+  section h2 {
+    color: #FF7F00;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    border-left: 6px solid #FF7F00;
+    padding-left: 12px;
+    letter-spacing: 1.1px;
+  }
+  p {
+    max-width: 700px;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  /* Cards */
+  .grid {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+  .card {
+    background: #fff7f0;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(255,127,0,0.3);
+    flex: 1 1 280px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(255,127,0,0.7);
+  }
+  .card h3 {
+    color: #cc6600;
+    margin-bottom: 12px;
+  }
+
+  /* Timeline */
+  .timeline {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    padding-left: 40px;
+  }
+    
+    
+
+    .banner {
+      width: 100%;
+      height: 75vh;
+      overflow: hidden;
+      position: relative;
+      padding-bottom: 50px;
+    }
+
+    .slides {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .slides img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: inherit;
+      opacity: 0;
+      transition: opacity 1.2s ease-in-out; /* fade effect */
+    }
+
+    .slides img.active {
+      opacity: 1;
+      z-index: 1;
+    }
+
+    /* Navigation dots */
+    .dots {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 2;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.6);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .dot.active {
+      background: #fff;
+    }
+
+    /* Responsive: smaller height on mobile */
+    @media (max-width: 768px) {
+      .banner {
+        height: 50vh;
+      }
+    }
+  
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    width: 4px;
+    height: 100%;
+    background: #FF7F00;
+    border-radius: 3px;
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+    padding-left: 30px;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #FF7F00;
+    border: 4px solid white;
+  }
+  .timeline-year {
+    font-weight: 700;
+    color: #FF7F00;
+    font-size: 1.2rem;
+  }
+
+  /* Gallery */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(250px, 1fr));
+    gap: 15px;
+  }
+  .gallery img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255,127,0,0.25);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+
+  /* Contact */
+  form {
+    max-width: 450px;
+  }
+  input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #FF7F00;
+    border-radius: 7px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    resize: vertical;
+  }
+  input:focus, textarea:focus {
+    outline:none;
+    border-color: #cc6600;
+    background: #fff4e5;
+  }
+  button[type=submit] {
+    background: #FF7F00;
+    border: none;
+    padding: 14px 0;
+    width: 100%;
+    font-weight: 700;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255,127,0,0.5);
+    transition: background 0.3s ease;
+  }
+  button[type=submit]:hover {
+    background: #cc6600;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #222;
+    color: #eee;
+    font-size: 0.9rem;
+  }
+  footer a {
+    color: #FF7F00;
+    margin: 0 10px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  footer a:hover {
+    color: #cc6600;
+  }
+
+  /* Responsive */
+  @media(max-width: 768px){
+    .hero h2 {
+      font-size: 2rem;
+    }
+    nav ul {
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .container {
+      padding: 0 15px;
+    }
+    .grid {
+      flex-direction: column;
+    }
+  }
+
+</style> -->
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Narendra Modi</h1>
+    <div class="menu-icon" id="menu-icon">
+      <i class="fa fa-bars"></i>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#biography">Biography</a></li>
+        <li><a href="#ideals">Ideals</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+       <div class="close-icon" id="close-icon">
+        <i class="fa fa-times"></i>
+      </div>
+    </nav>
+
+    <select id="lang-select" aria-label="Language Switcher">
+      <option value="en">English</option>
+      <option value="hi">Hindi</option>
+    </select>
+  </div>
+</header>
+
+ <div class="banner">
+    <div class="slides" id="slides">
+      <img src="modi2.avif" alt="Image 1">
+      <img src="modi3.jpg" alt="Image 2">
+      <img src="Prime-Minister-Narendra-Modi-addressed-the-G20-Dig_1692433793101.webp" alt="Image 3">
+      <img src="modi2.avif" alt="Image 4">
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+
+<section id="about" class="container" tabindex="-1" aria-labelledby="about-title">
+  <h2 id="about-title">About</h2>
+  <p>Shri Narendra Modi is the 14th Prime Minister of India, known for transformative leadership and an inclusive vision for development.</p>
+</section>
+
+<section id="biography" class="container" tabindex="-1" aria-labelledby="biography-title">
+  <h2 id="biography-title">Biography</h2>
+  <p>Born in 1950 in Vadnagar, Gujarat, Modi rose through grassroots politics to become a prominent national leader, holding office since 2014.</p>
+</section>
+
+<section id="ideals" class="container" tabindex="-1" aria-labelledby="ideals-title">
+  <h2 id="ideals-title">Ideals & Vision</h2>
+  <p>Emphasizing transparency, good governance, and sustainable growth, Modi's vision is inclusive progress for every citizen across the country.</p>
+</section>
+
+<section id="timeline" class="container" tabindex="-1" aria-labelledby="timeline-title">
+  <h2 id="timeline-title">Timeline</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-year">2001</div>
+      <p>Appointed Chief Minister of Gujarat.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-year">2014</div>
+      <p>Became Prime Minister of India.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-year">2019</div>
+      <p>Re-elected as PM with historic mandate.</p>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="container" tabindex="-1" aria-labelledby="news-title">
+  <h2 id="news-title">Latest News</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Modi launches new Digital India campaign</h3>
+      <p>Government focuses on tech-driven growth to empower citizens nationwide.</p>
+    </div>
+    <div class="card">
+      <h3>New infrastructure policies announced</h3>
+      <p>Massive investment plans unveiled for renewable and urban development.</p>
+    </div>
+  </div>
+</section>
+
+<section id="programs" class="container" tabindex="-1" aria-labelledby="programs-title">
+  <h2 id="programs-title">Programs & Events</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Swachh Bharat Abhiyan</h3>
+      <p>Nationwide cleanliness and sanitation drive since 2014.</p>
+    </div>
+    <div class="card">
+      <h3>Make in India</h3>
+      <p>Promoting domestic manufacturing & investments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="container" tabindex="-1" aria-labelledby="gallery-title">
+  <h2 id="gallery-title">Gallery</h2>
+  <div class="gallery">
+    <img src="https://th.bing.com/th/id/OIP.8PkQyOgF_Jth2Dz_6hxtfAHaD4?w=282&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Narendra Modi at event" />
+    <img src="https://th.bing.com/th/id/OIP.SOXHZ8lFzwTBXzayOG_U2wHaEe?w=256&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="Narendra Modi addressing crowd" />
+    <img src="modi2.avif" alt="Narendra Modi meeting people" />
+  </div>
+</section>
+
+<section id="live-video" class="container" tabindex="-1" aria-label="Live Video Section">
+  <h2>Live Video</h2>
+  <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:10px; box-shadow: 0 4px 10px rgba(255,127,0,0.25);">
+    <iframe src="https://www.youtube.com/embed/KBSKOBbhIyo?si=PxjljhPErOrcfP8J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Live Video Stream" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%; border-radius:10px;"></iframe>
+  </div>
+</section>
+
+<section id="contact" class="container" tabindex="-1" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact Us</h2>
+  <form id="contact-form" aria-label="Contact form">
+    <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" aria-label="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Narendra Modi. All rights reserved.</p>
+  <p>
+    <a href="https://twitter.com/narendramodi" aria-label="Twitter">Twitter</a> | 
+    <a href="https://facebook.com/narendramodi" aria-label="Facebook">Facebook</a> | 
+    <a href="https://instagram.com/narendramodi" aria-label="Instagram">Instagram</a>
+  </p>
+</footer>
+
+<script>
+    const slides = document.querySelectorAll(".slides img");
+    const dotsContainer = document.getElementById("dots");
+    let index = 0;
+    let autoPlay;
+
+    // Create dots dynamically
+    slides.forEach((_, i) => {
+      const dot = document.createElement("div");
+      dot.classList.add("dot");
+      if (i === 0) dot.classList.add("active");
+      dot.addEventListener("click", () => {
+        index = i;
+        showSlide();
+        resetAutoPlay();
+      });
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = document.querySelectorAll(".dot");
+
+    function showSlide() {
+      slides.forEach((img, i) => {
+        img.classList.toggle("active", i === index);
+        dots[i].classList.toggle("active", i === index);
+      });
+    }
+
+    function nextSlide() {
+      index = (index + 1) % slides.length;
+      showSlide();
+    }
+
+    function prevSlide() {
+      index = (index - 1 + slides.length) % slides.length;
+      showSlide();
+    }
+
+    function startAutoPlay() {
+      autoPlay = setInterval(nextSlide, 5000); // 5s
+    }
+
+    function resetAutoPlay() {
+      clearInterval(autoPlay);
+      startAutoPlay();
+    }
+
+    // Auto play start
+    startAutoPlay();
+
+    // Pause on hover
+    const banner = document.getElementById("banner");
+    banner.addEventListener("mouseenter", () => clearInterval(autoPlay));
+    banner.addEventListener("mouseleave", startAutoPlay);
+
+    // Keyboard navigation
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") {
+        nextSlide();
+        resetAutoPlay();
+      } else if (e.key === "ArrowLeft") {
+        prevSlide();
+        resetAutoPlay();
+      }
+    });
+
+    // Swipe support (mobile)
+    let touchStartX = 0;
+    banner.addEventListener("touchstart", (e) => {
+      touchStartX = e.touches[0].clientX;
+    });
+
+    banner.addEventListener("touchend", (e) => {
+      let touchEndX = e.changedTouches[0].clientX;
+      if (touchEndX < touchStartX - 50) {
+        nextSlide();
+      } else if (touchEndX > touchStartX + 50) {
+        prevSlide();
+      }
+      resetAutoPlay();
+    });
+
+     const menuIcon = document.getElementById('menu-icon');
+  const nav = document.getElementById('nav');
+  const closeIcon = document.getElementById('close-icon');
+
+  menuIcon.addEventListener('click', () => {
+    nav.classList.add('active');
+  });
+
+  closeIcon.addEventListener('click', () => {
+    nav.classList.remove('active');
+  });
+  
+  </script>
+
+</body>
+</html>
